@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anna & Max – Wir heiraten</title>
+<meta name="claude:search" content="Hochzeitswebsite auf Deutsch mit Countdown, Ablaufplan, Anfahrt und Zusage-Formular. Ruhiges Design in Salbeigrün und Elfenbein mit großer Schrift. Namen, Datum und Ort sind Platzhalter.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --bg:#f3f1ea; --surface:#e8ebe0; --ink:#26302a; --muted:#5d695f; --accent:#4a6b57; --line:#c9cfc0;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#1b211d; --surface:#252d27; --ink:#ecebe2; --muted:#a3ae a5; --accent:#9cc3a9; --line:#3a453d;}
+}
+:root[data-theme="dark"]{--bg:#1b211d; --surface:#252d27; --ink:#ecebe2; --muted:#a3aea5; --accent:#9cc3a9; --line:#3a453d;}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--muted:#a3aea5}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1.05rem/1.7 "Jost",system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:3rem 1.5rem}
+.hero p{margin:0;color:var(--muted)}
+.hero h1{font-size:clamp(3.2rem,16vw,8rem);margin:1.2rem 0;font-style:italic}
+.hero .amp{color:var(--accent)}
+.date{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.6rem;color:var(--ink)}
+.count{display:flex;gap:1.5rem;margin-top:2.5rem}
+.count div{min-width:3.6rem}
+.count b{display:block;font:400 2.2rem "Cormorant Garamond",Georgia,serif;color:var(--accent)}
+.count span{font-size:.85rem;color:var(--muted)}
+nav{display:flex;justify-content:center;gap:1.4rem;flex-wrap:wrap;padding:1rem;border-block:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;font-weight:400}
+nav a:hover,nav a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+section{max-width:40rem;margin:0 auto;padding:4.5rem 1.5rem}
+section h2{font-size:2.6rem;margin-bottom:1.5rem}
+.alt{background:var(--surface);max-width:none}
+.alt>div{max-width:40rem;margin:0 auto}
+dl{margin:0}
+dl div{display:flex;gap:1.2rem;padding:.9rem 0;border-bottom:1px solid var(--line)}
+dt{min-width:4.5rem;color:var(--accent);font-weight:500}
+dd{margin:0}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.35rem;font-weight:400}
+input,select,textarea{font:inherit;padding:.75rem .9rem;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{font:500 1rem "Jost",sans-serif;padding:.9rem 1.4rem;border:0;border-radius:4px;background:var(--accent);color:var(--bg);cursor:pointer}
+.ok{display:none;padding:1.2rem;border:1px solid var(--accent);border-radius:4px}
+footer{text-align:center;padding:3rem 1.5rem;color:var(--muted);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;font-style:italic}
+</style>
+</head>
+<body>
+<header class="hero">
+  <p>Wir heiraten</p>
+  <h1>Anna <span class="amp">&</span> Max</h1>
+  <div class="date">Samstag, 12. Juni 2027</div>
+  <p>Schloss Musterburg, Musterstadt</p>
+  <div class="count" aria-live="off">
+    <div><b id="d">–</b><span>Tage</span></div>
+    <div><b id="h">–</b><span>Stunden</span></div>
+    <div><b id="m">–</b><span>Minuten</span></div>
+  </div>
+</header>
+<nav>
+  <a href="#ablauf">Ablauf</a><a href="#anfahrt">Anfahrt</a><a href="#infos">Infos</a><a href="#zusage">Zusage</a>
+</nav>
+
+<section id="ablauf">
+  <h2>Ablauf</h2>
+  <dl>
+    <div><dt>14:00</dt><dd>Freie Trauung im Schlossgarten</dd></div>
+    <div><dt>15:30</dt><dd>Sektempfang und Kaffee</dd></div>
+    <div><dt>18:00</dt><dd>Festliches Abendessen</dd></div>
+    <div><dt>20:30</dt><dd>Eröffnungstanz und Feier</dd></div>
+  </dl>
+</section>
+
+<section id="anfahrt" class="alt"><div>
+  <h2>Anfahrt</h2>
+  <p>Schloss Musterburg, Schlossallee 1, 12345 Musterstadt. Parkplätze gibt es direkt am Schloss. Vom Bahnhof Musterstadt fährt ein Shuttle zwischen 12:30 und 13:30 Uhr.</p>
+  <p>Zimmer haben wir im Hotel Am Park reserviert. Stichwort bei der Buchung: „Hochzeit Anna & Max“.</p>
+</div></section>
+
+<section id="infos">
+  <h2>Gut zu wissen</h2>
+  <dl>
+    <div><dt>Kleidung</dt><dd>Festlich. Für den Garten sind flache Schuhe praktisch.</dd></div>
+    <div><dt>Geschenke</dt><dd>Wir freuen uns über einen Beitrag zu unserer Hochzeitsreise.</dd></div>
+    <div><dt>Fotos</dt><dd>Bei der Trauung bitten wir euch, die Handys wegzulassen.</dd></div>
+    <div><dt>Kontakt</dt><dd>trauzeugin@example.de</dd></div>
+  </dl>
+</section>
+
+<section id="zusage" class="alt"><div>
+  <h2>Sagt uns Bescheid</h2>
+  <p>Bitte antwortet bis zum 1. Mai 2027.</p>
+  <form id="rsvp">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Kommst du?
+      <select name="zusage"><option>Ja, ich komme</option><option>Leider nein</option></select>
+    </label>
+    <label>Anzahl Personen<input name="anzahl" type="number" min="1" max="10" value="1"></label>
+    <label>Allergien oder Wünsche zum Essen<textarea name="essen" rows="3"></textarea></label>
+    <button type="submit">Zusage senden</button>
+  </form>
+  <div class="ok" id="ok" role="status"></div>
+</div></section>
+
+<footer>Wir freuen uns auf euch.</footer>
+
+<script>
+(function(){
+  var ziel=new Date("2027-06-12T14:00:00");
+  function tick(){
+    var s=Math.max(0,Math.floor((ziel-new Date())/1000));
+    document.getElementById("d").textContent=Math.floor(s/86400);
+    document.getElementById("h").textContent=Math.floor(s%86400/3600);
+    document.getElementById("m").textContent=Math.floor(s%3600/60);
+  }
+  tick(); setInterval(tick,30000);
+  document.getElementById("rsvp").addEventListener("submit",function(e){
+    e.preventDefault();
+    var f=e.target, ok=document.getElementById("ok");
+    var kommt=f.zusage.value.indexOf("Ja")===0;
+    ok.textContent=kommt?"Danke, "+f.name.value+"! Wir haben dich eingetragen und freuen uns auf dich.":"Danke für die Nachricht, "+f.name.value+". Schade, dass du nicht dabei sein kannst.";
+    ok.style.display="block"; f.style.display="none";
+  });
+})();
+</script>
+</body>
+</html>
